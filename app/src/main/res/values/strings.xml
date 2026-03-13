@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SYMPLE</string>
+    <string name="tagline">your menstrual assistant</string>
+
+    <!-- Splash -->
+    <string name="splash_title">SYMPLE</string>
+    <string name="splash_subtitle">your menstrual assistant</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Selamat Datang! 🌸</string>
+    <string name="onboarding_subtitle">Mari kenali siklus menstruasimu</string>
+    <string name="onboarding_name_hint">Masukkan nama kamu</string>
+    <string name="onboarding_cycle_label">Rata-rata panjang siklus (hari)</string>
+    <string name="onboarding_start">Mulai</string>
+    <string name="onboarding_skip">Lewati</string>
+
+    <!-- Home -->
+    <string name="home_title">Beranda</string>
+    <string name="home_sign_in_button">🌸 Catat Hari Ini</string>
+    <string name="home_signed_in_today">Sudah dicatat hari ini ✓</string>
+    <string name="home_cycle_summary">Ringkasan Siklus</string>
+    <string name="home_current_cycle_day">Hari ke-%d siklus</string>
+    <string name="home_days_since_last">%d hari sejak menstruasi terakhir</string>
+    <string name="home_no_data">Belum ada data. Mulai catat hari pertamamu!</string>
+    <string name="home_prediction_label">Prediksi</string>
+    <string name="home_greeting">Halo, %s! 💕</string>
+    <string name="home_greeting_default">Halo! 💕</string>
+
+    <!-- History -->
+    <string name="history_title">Riwayat</string>
+    <string name="history_empty">Belum ada riwayat siklus</string>
+    <string name="history_cycle_number">Siklus #%d</string>
+    <string name="history_duration">%d hari</string>
+    <string name="history_ongoing">Masih berlangsung</string>
+    <string name="history_date_range">%s — %s</string>
+
+    <!-- Insight -->
+    <string name="insight_title">Statistik</string>
+    <string name="insight_avg_duration">Rata-rata Durasi Haid</string>
+    <string name="insight_avg_cycle">Rata-rata Panjang Siklus</string>
+    <string name="insight_total_cycles">Total Siklus Tercatat</string>
+    <string name="insight_days">%s hari</string>
+    <string name="insight_chart_title">Riwayat Panjang Siklus</string>
+    <string name="insight_no_data">Belum cukup data untuk menampilkan statistik.\nCatat minimal 2 siklus untuk melihat insight.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_name">Nama</string>
+    <string name="settings_name_hint">Masukkan nama kamu</string>
+    <string name="settings_notification">Waktu Notifikasi</string>
+    <string name="settings_notification_time">%02d:%02d</string>
+    <string name="settings_reset">Reset Semua Data</string>
+    <string name="settings_reset_confirm_title">Reset Data?</string>
+    <string name="settings_reset_confirm_message">Semua data siklus dan pengaturan akan dihapus. Tindakan ini tidak bisa dibatalkan.</string>
+    <string name="settings_reset_confirm">Hapus</string>
+    <string name="settings_cancel">Batal</string>
+    <string name="settings_saved">Perubahan disimpan ✓</string>
+    <string name="settings_data_reset">Data berhasil direset</string>
+    <string name="settings_save">Simpan</string>
+    <string name="settings_cycle_length">Panjang Siklus Default</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_insight">Statistik</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Pengingat SYMPLE</string>
+    <string name="notification_channel_desc">Notifikasi pengingat harian dari SYMPLE</string>
+    <string name="notification_sign_in_title">Jangan Lupa Catat! 🌸</string>
+    <string name="notification_sign_in_body">Hei, jangan lupa catat harimu hari ini! 🌸</string>
+    <string name="notification_cycle_title">Perhatikan Tubuhmu 💕</string>
+    <string name="notification_cycle_approaching">Siklus baru mungkin akan segera dimulai. Perhatikan gejala seperti kram, mood swing, atau spotting ya 🌷</string>
+    <string name="notification_cycle_late">Sudah lebih dari 30 hari sejak menstruasi terakhir. Ini bisa saja normal — tapi kalau kamu merasa perlu, coba lakukan tes kehamilan ya. Apapun hasilnya, kamu tidak sendiri 💕</string>
+    <string name="notification_abnormal_title">Kami Peduli Padamu 💗</string>
+    <string name="notification_abnormal_long">Kamu sudah mencatat haid selama %d hari berturut-turut. Kalau kamu merasa khawatir, coba ceritakan ke orang yang kamu percaya ya 🌸</string>
+    <string name="notification_abnormal_very_long">Haidmu sudah berlangsung lebih dari 18 hari. Kami sarankan untuk berkonsultasi dengan dokter atau bidan untuk memastikan semuanya baik-baik saja. Kami di sini untukmu 💕</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="permission_notification_title">Izin Notifikasi</string>
+    <string name="permission_notification_message">SYMPLE memerlukan izin notifikasi untuk mengirimkan pengingat harian. Kamu bisa mengubahnya kapan saja di pengaturan.</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Theme -->
+    <style name="Theme.SYMPLE03" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pink_accent</item>
+        <item name="colorPrimaryVariant">@color/pink_solid</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/dusty_rose</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/pink_background</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/status_bar_color</item>
+        <item name="android:navigationBarColor">@color/nav_bar_color</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="Theme.SYMPLE03.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/pink_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.SYMPLE03</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="SympleCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+    </style>
+
+    <!-- Button Style -->
+    <style name="SympleButton" parent="Widget.Material3.Button">
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="backgroundTint">@color/pink_accent</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <!-- Outlined Button -->
+    <style name="SympleButtonOutlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="strokeColor">@color/pink_accent</item>
+        <item name="android:textColor">@color/pink_accent</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="SympleTextTitle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SympleTextSubtitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="SympleTextBody">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="SympleTextCaption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+</resources>

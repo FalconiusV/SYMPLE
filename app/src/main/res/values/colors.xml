@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Pink Palette -->
+    <color name="pink_primary">#FFC0CB</color>
+    <color name="pink_light">#FFB6C1</color>
+    <color name="pink_accent">#FF85A1</color>
+    <color name="pink_background">#FFF0F3</color>
+    <color name="pink_surface">#FFF5F7</color>
+    <color name="pink_solid">#FF6B8A</color>
+    <color name="pink_prediction">#FFD6E0</color>
+
+    <!-- Dusty Rose & Cream -->
+    <color name="dusty_rose">#C9929D</color>
+    <color name="cream_white">#FFFAF5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#3D2B2F</color>
+    <color name="text_secondary">#8C6D73</color>
+    <color name="text_hint">#BFA3A8</color>
+    <color name="text_on_pink">#FFFFFF</color>
+
+    <!-- UI Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#F0D6DB</color>
+    <color name="calendar_today_border">#FF85A1</color>
+    <color name="ripple_pink">#33FF85A1</color>
+    <color name="status_bar_color">#FFF0F3</color>
+    <color name="nav_bar_color">#FFFFFF</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_active">#FF85A1</color>
+    <color name="bottom_nav_inactive">#BFA3A8</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_line">#FF85A1</color>
+    <color name="chart_fill">#33FF85A1</color>
+    <color name="chart_grid">#F0D6DB</color>
+</resources>
